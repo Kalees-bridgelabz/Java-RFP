@@ -13,6 +13,10 @@ public class LinkListMain {
         list.add(30);
         list.add(56);
 
+        list.append(56);
+        list.append(30);
+        list.append(70);
+
         list.display();
     }
 }

@@ -3,6 +3,7 @@ package day14.linklist;
 public class LinkedList<T> {
 
     Node<T> head;
+    Node<T> tail;
 
     public void create(T data) {
 
@@ -31,6 +32,18 @@ public class LinkedList<T> {
         } else {
             newNode.next = head;
             head = newNode;
+        }
+    }
+
+    public void append(T data) {
+
+        Node<T> newNode = new Node<>(data);
+
+        if (head == null) {
+            head = tail = newNode;
+        } else {
+            tail.next = newNode;
+            tail = newNode;
         }
     }
 
