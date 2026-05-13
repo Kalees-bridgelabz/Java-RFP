@@ -122,25 +122,43 @@ public class LinkedList<T> {
         return false;
     }
 
-//    public void insertAfter(T key, T data) {
-//
-//        Node<T> temp = head;
-//
-//        while (temp != null) {
-//
-//            if (temp.data.equals(key)) {
-//
-//                Node<T> newNode = new Node<>(data);
-//
-//                newNode.next = temp.next;
-//                temp.next = newNode;
-//
-//                return;
-//            }
-//
-//            temp = temp.next;
-//        }
-//    }
+    public void delete(T key) {
+
+        if (head == null) {
+            return;
+        }
+
+        if (head.data.equals(key)) {
+            head = head.next;
+            return;
+        }
+
+        Node<T> temp = head;
+
+        while (temp.next != null &&
+                !temp.next.data.equals(key)) {
+
+            temp = temp.next;
+        }
+
+        if (temp.next != null) {
+            temp.next = temp.next.next;
+        }
+    }
+
+    public int size() {
+
+        int count = 0;
+
+        Node<T> temp = head;
+
+        while (temp != null) {
+            count++;
+            temp = temp.next;
+        }
+
+        return count;
+    }
 
 
 
