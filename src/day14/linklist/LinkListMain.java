@@ -14,9 +14,18 @@ public class LinkListMain {
         list.add(56);
 
         list.append(56);
+        list.append(30);
         list.append(70);
 
-        list.insertAfter(56, 30);
+        list.pop();
+
+        //list.display();
+
+
+//        list.append(56);
+//        list.append(70);
+//
+//        list.insertAfter(56, 30);
 
         list.display();
     }
