@@ -29,6 +29,8 @@ public class LinkListMain {
 //
 //        list.insertAfter(56, 30);
 
+        list.insertAfter(30, 40);
+
         boolean found = list.search(30);
 
         System.out.println("30 Found : " + found);
