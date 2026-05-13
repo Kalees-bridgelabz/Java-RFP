@@ -22,7 +22,22 @@ public class LinkedList<T> {
         }
     }
 
-    public void display() {
+    public void add(T data) {
+
+        Node<T> newNode = new Node<>(data);
+
+        if (head == null) {
+            head = newNode;
+        } else {
+            newNode.next = head;
+            head = newNode;
+        }
+    }
+
+
+
+
+        public void display() {
 
         Node<T> temp = head;
 
