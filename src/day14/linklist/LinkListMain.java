@@ -1,0 +1,14 @@
+package day14.linklist;
+
+public class LinkListMain {
+    public static void main(String[] args) {
+
+        LinkedList<Integer> list = new LinkedList<>();
+
+        list.create(56);
+        list.create(30);
+        list.create(70);
+
+        list.display();
+    }
+}
