@@ -47,5 +47,15 @@ public class LinkListMain {
 
 
         list.display();
+
+        OrderedLinkedList<Integer> ol =
+                new OrderedLinkedList<>();
+
+        ol.add(56);
+        ol.add(30);
+        ol.add(40);
+        ol.add(70);
+
+        ol.display();
     }
 }
