@@ -19,7 +19,7 @@ public class LinkListMain {
 
         //list.pop();
 
-        list.popLast();
+       // list.popLast();
 
         //list.display();
 
@@ -28,6 +28,11 @@ public class LinkListMain {
 //        list.append(70);
 //
 //        list.insertAfter(56, 30);
+
+        boolean found = list.search(30);
+
+        System.out.println("30 Found : " + found);
+
 
         list.display();
     }

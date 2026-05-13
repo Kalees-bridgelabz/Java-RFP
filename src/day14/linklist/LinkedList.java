@@ -106,6 +106,22 @@ public class LinkedList<T> {
         return data;
     }
 
+    public boolean search(T key) {
+
+        Node<T> temp = head;
+
+        while (temp != null) {
+
+            if (temp.data.equals(key)) {
+                return true;
+            }
+
+            temp = temp.next;
+        }
+
+        return false;
+    }
+
 
 
         public void display() {
