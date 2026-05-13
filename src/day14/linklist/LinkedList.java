@@ -47,6 +47,25 @@ public class LinkedList<T> {
         }
     }
 
+    public void insertAfter(T key, T data) {
+
+        Node<T> temp = head;
+
+        while (temp != null) {
+
+            if (temp.data.equals(key)) {
+
+                Node<T> newNode = new Node<>(data);
+
+                newNode.next = temp.next;
+                temp.next = newNode;
+
+                return;
+            }
+
+            temp = temp.next;
+        }
+    }
 
 
 
